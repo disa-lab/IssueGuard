@@ -12,8 +12,8 @@ The overall methodology of IssueGuard is shown below:
 
 IssueGuard classifies extracted candidates into two categories: **Secret** and **Non-sensitive**, based on the annotation criteria defined in the following work:
 
-*Sadif Ahmed, Md Nafiu Rahman, Zahin Wahab, Gias Uddin, and Rifat Shahriyar. "Secret Leak Detection in Software Issue Reports using LLMs: A Comprehensive Evaluation" (2025).*
-[Paper Link](https://2026.msrconf.org/details/msr-2026-technical-papers/15/Secret-Leak-Detection-in-Software-Issue-Reports-using-LLMs-A-Comprehensive-Evaluatio)
+*Sadif Ahmed, Md Nafiu Rahman, Zahin Wahab, Gias Uddin, and Rifat Shahriyar. "Secret Leak Detection in Software Issue Reports using LLMs: A Comprehensive Evaluation." In Proceedings of the 23rd International Conference on Mining Software Repositories (MSR '26), 2026.*
+[Paper Link](https://doi.org/10.1145/3793302.3793348) · [Replication package](https://github.com/LLM4Secrets/secrets-in-issues)
 
 
 ## System Requirements
@@ -27,14 +27,14 @@ IssueGuard classifies extracted candidates into two categories: **Secret** and *
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/nafiurahman00/IssueGuard.git
+git clone https://github.com/disa-lab/IssueGuard.git
 cd IssueGuard
 ```
 
 ### Download the Model
 Download the pre-trained CodeBERT model from GitHub releases:
 
-1. Go to the [GitHub Releases page](https://github.com/nafiurahman00/IssueGuard/releases)
+1. Go to the [GitHub Releases page](https://github.com/disa-lab/IssueGuard/releases)
 2. Download the `models.zip` file from the latest release
 3. Extract the `models.zip` file in the root directory of the project
 
@@ -159,4 +159,10 @@ After setup, the `gh` alias is transparently replaced by the wrapper — your no
 | `ISSUEGUARD_TIMEOUT` | `30` | Request timeout in seconds |
 
 For full details and uninstall instructions, see [cli-tool/README.md](cli-tool/README.md).
+
+## License
+
+The IssueGuard code is released under the [MIT License](LICENSE).
+
+The regular expressions in `Secret-Regular-Expression.xlsx` are not covered by that license. They were collected from other projects, as its `Source` column shows: most come from [TruffleHog](https://github.com/trufflesecurity/trufflehog) (AGPL-3.0), and a few from Meli et al. (NDSS 2019). They keep their original terms.
 
